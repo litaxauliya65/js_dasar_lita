@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+function tambah(a, b) {
+    return a + b;
+}
+
+function kurang(a, b) {
+    return a - b;
+}
+
+function kali(a, b) {
+    return a * b;
+}
+
+function bagi(a, b) {
+    return a / b;
+}
+
+let pilihan = 0;
+
+while (pilihan != 5) {
+
+    console.log("===== KALKULATOR =====");
+    console.log("[1] Penjumlahan");
+    console.log("[2] Pengurangan");
+    console.log("[3] Perkalian");
+    console.log("[4] Pembagian");
+    console.log("[5] Exit");
+
+    pilihan = parseInt(prompt("Masukkan pilihan:"));
+
+    if (pilihan >= 1 && pilihan <= 4) {
+
+        let a = parseFloat(prompt("Masukkan angka pertama:"));
+        let b = parseFloat(prompt("Masukkan angka kedua:"));
+
+        if (pilihan == 1) {
+            console.log("Hasil: " + tambah(a, b));
+
+        } else if (pilihan == 2) {
+            console.log("Hasil: " + kurang(a, b));
+
+        } else if (pilihan == 3) {
+            console.log("Hasil: " + kali(a, b));
+
+        } else if (pilihan == 4) {
+
+            if (b != 0) {
+                console.log("Hasil: " + bagi(a, b));
+            } else {
+                console.log("Tidak bisa dibagi dengan nol!");
+            }
+        }
+
+    } else if (pilihan == 5) {
+        console.log("Kalkulator selesai!");
+
+    } else {
+        console.log("Pilihan tidak tersedia!");
+    }
+}
+
+    </script>
+</body>
+</html>

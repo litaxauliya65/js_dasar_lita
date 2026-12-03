@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // //C.1
+    // let n = parseInt(prompt("Masukkan nilai n:"));
+    // let hasil = 1;
+
+    // for (let i = 1; i <= n; i++) {
+    //     hasil = hasil * i;
+    // }
+
+    // console.log(n + "! = " + hasil);
+
+// C.2
+
+    // let n = parseInt(prompt("Masukkan nilai n:"));
+
+    // let hasil = 1;
+    // let teks = "";
+
+    // for (let i = n; i >= 1; i--) {
+    //     hasil = hasil * i;
+
+    //     teks = teks + i;
+
+    //     if (i > 1) {
+    //         teks = teks + "*";
+    //     }
+    // }
+
+    // console.log(n + "!=" + teks + "=" + hasil);
+
+// C.3
+    // let n = parseInt(prompt("Masukkan jumlah deret Fibonacci:"));
+
+    // let a = 0;
+    // let b = 1;
+
+    // for (let i = 1; i <= n; i++) {
+    //     console.log(a);
+
+    //     let berikutnya = a + b;
+    //     a = b;
+    //     b = berikutnya;
+    // }
+
+// C.4
+
+    // let a = parseInt(prompt("Masukkan bilangan A:"));
+    // let b = parseInt(prompt("Masukkan bilangan B:"));
+
+    // let x = Math.abs(a);
+    // let y = Math.abs(b);
+
+    // while (y != 0) {
+    //     let sisa = x % y;
+
+    //     x = y;
+    //     y = sisa;
+    // }
+
+    // console.log("FPB dari " + a + " dan " + b + " adalah " + x);
+
+// C.5
+
+// let suara1 = 0;
+// let suara2 = 0;
+
+// let usernameBenar = "admin";
+// let passwordBenar = "12345";
+
+// let pilihan = 0;
+
+// while (pilihan != 3) {
+
+//     console.log("===== PEMILIHAN KETUA KELAS =====");
+//     console.log("[1] Rumana");
+//     console.log("[2] Muhidin");
+//     console.log("[3] Cetak Rekap (Khusus Panitia)");
+
+//     pilihan = parseInt(prompt("Masukkan pilihan:"));
+
+//     if (pilihan == 1) {
+
+//         suara1++;
+//         console.log("Suara berhasil diberikan kepada Rumana!");
+
+//     } else if (pilihan == 2) {
+
+//         suara2++;
+//         console.log("Suara berhasil diberikan kepada Muhidin!");
+
+//     } else if (pilihan == 3) {
+
+//         let username = prompt("Masukkan username:");
+//         let password = prompt("Masukkan password:");
+
+//         if (username == usernameBenar &&
+//             password == passwordBenar) {
+
+//             console.log("===== REKAP SUARA =====");
+//             console.log("Rumana: " + suara1 + " suara");
+//             console.log("Muhidin: " + suara2 + " suara");
+
+//             if (suara1 > suara2) {
+//                 console.log("Pemenang: Rumana");
+//             } else if (suara2 > suara1) {
+//                 console.log("Pemenang: Muhidin");
+//             } else {
+//                 console.log("Hasil: Seri");
+//             }
+
+//         } else {
+
+//             console.log("Username atau password salah!");
+
+//         }
+
+//     } else {
+
+//         console.log("Pilihan tidak tersedia!");
+
+//     }
+// }
+
+// C.6
+
+        // A. Pola Segitiga Bintang
+        // let n = 4;
+
+        // for (let i = 1; i <= n; i++) {
+        //     let hasil = "";
+
+        //     for (let j = 1; j <= i; j++) {
+        //         hasil += "* ";
+        //     }
+
+        //     console.log(hasil);
+        // }
+
+        // B. Pola Angka 0 dan Bintang
+        // let n = 4;
+
+        // for (let i = 1; i <= n; i++) {
+        //     let hasil = "";
+
+        //     for (let j = 1; j <= i; j++) {
+        //         if (j == i) {
+        //             hasil += "* ";
+        //         } else {
+        //             hasil += "0 ";
+        //         }
+        //     }
+
+        //     console.log(hasil);
+        // }
+
+        // C. Pola Bintang X
+
+        // let n = 5;
+
+        // for (let i = 1; i <= n; i++) {
+        //     let hasil = "";
+
+        //     for (let j = 1; j <= n; j++) {
+        //         if (i == j || i + j == n + 1) {
+        //             hasil += "* ";
+        //         } else {
+        //             hasil += "0 ";
+        //         }
+        //     }
+
+        //     console.log(hasil);
+        // }
+
+        // D. Pola Angka 0 dan Bintang Bertambah
+
+        // let n = 3;
+
+        // for (let i = 1; i <= n; i++) {
+        //     let hasil = "";
+
+        //     for (let j = 1; j <= n + 3 - i; j++) {
+        //         hasil += "0";
+        //     }
+
+        //     for (let k = 1; k <= (2 * i - 1); k++) {
+        //         hasil += "*";
+        //     }
+
+        //     console.log(hasil);
+        // }
+    </script>
+</body>
+</html>
